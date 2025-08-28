@@ -1,0 +1,90 @@
+1  cd
+    2  clear
+    3  df -h
+    4  ufw status
+    5  ufw allow 3000
+    6  ufw status
+    7  kubectl get pods
+    8  kubectl get pods -n monitoring
+    9  ufw status
+   10  ufw allow 13000
+   11  kubectl get pods -n monitoring
+   12  kubectl get svc
+   13  ufw status
+   14  ufw allow 8080
+   15  kubectl get svc
+   16  kubectl get svc -n <namespace>
+   17  kubectl get svc -n monitoring
+   18  history
+   19  kubectl get svc kind-prometheus-grafana -n <namespace> -o yaml
+   20  kubectl get svc kind-prometheus-grafana -n monitoring -o yaml
+   21  kubectl get nodes -o wide
+   22  ufw status
+   23  ifconfig
+   24  df -h
+   25  du -h /var/lib | sort -hr | head -n 20
+   26  cd /var/lib
+   27  du -sh *
+   28  git
+   29  git help
+   30  git --version
+   31  pwd
+   32  ls
+   33  cd
+   34  df -h
+   35  clear
+   36  git --version
+   37  df -h
+   38  netstat -tunlp
+   39  clear
+   40  df -h
+   41  clear
+   42  mkdir devops
+   43  cd devops/
+   44  ls
+   45  nano python.py
+   46  python python.py
+   47  python3 python.py
+   48  ls
+   49  ls -al
+   50  git init
+   51  ls
+   52  ls -al
+   53  git status
+   54  ls
+   55  git status
+   56  git add python.py
+   57  git status
+   58  git rm --cached
+   59  git rm --cached python.py
+   60  git status
+   61  git add /
+   62  git add .
+   63  git status
+   64  git commit -m "added testing file"
+   65  git commit -m python.py
+   66  git status
+   67  git commit -m "added testing files"
+   68  git config --global user.email "rahulvish728.rv33@gmail.com"
+   69  git config --global user.name "RV"
+   70  git commit -m "added testing files"
+   71  git status
+   72  git rm --cached python.py
+   73  git status
+   74  git commit -m "added testing files"
+   75  git status
+   76  git add .
+   77  git status
+   78  git commit -m "added testing files"
+   79  git status
+   80  rm python.py
+   81  ls
+   82  ls -al
+   83  git status
+   84  git restore python.py
+   85  git status
+   86  ls -al
+   87  python3 python.py
+   88  git status
+   89  ls
+   90  nano gitcommand.txt
